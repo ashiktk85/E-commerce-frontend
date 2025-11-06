@@ -1,7 +1,7 @@
 import React from 'react';
 import HeroWithNav from '../../components/HeroWithNav';
 
-const Hero = () => {
+const LandingPage = () => {
     return (
         <>
             <HeroWithNav />
@@ -9,4 +9,4 @@ const Hero = () => {
     );
 }
 
-export default Hero;
+export default LandingPage;

@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { IoSearchSharp } from "react-icons/io5";
 import { MdOutlineAttachEmail } from "react-icons/md";
 import Divider from '@mui/material/Divider';
+import { Link } from 'react-router-dom';
 
 
 const HeroWithNav = () => {
@@ -35,15 +36,15 @@ const HeroWithNav = () => {
                     </div>
                     <div className={`flex gap-5 text-sm font-medium transition-colors duration-300 ${scrolled ? 'text-black' : 'text-white'}`}>
                         <p className='cursor-pointer'>UNITED STATES</p>
-                        <p className='cursor-pointer'>LOGIN</p>
+                        <Link to='/login' className='cursor-pointer'>LOGIN</Link>
                         <p className='cursor-pointer'><IoSearchSharp size={20} /></p>
                         <p className='cursor-pointer'><MdOutlineAttachEmail size={20} /></p>
                     </div>
                 </nav>
                 <Divider sx={{
-                    backgroundColor: 'white',  
-                    marginLeft: 2,             
-                    marginRight: 2,            
+                    backgroundColor: 'white',
+                    marginLeft: 2,
+                    marginRight: 2,
                 }} />
             </header>
 
@@ -68,8 +69,6 @@ const HeroWithNav = () => {
             <section className="h-screen bg-cover bg-center  flex flex-col justify-center items-center text-white text-center px-4 bg-white" >
 
             </section>
-
-
         </>
     );
 }

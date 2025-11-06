@@ -1,15 +1,16 @@
-import Hero from "./Pages/User/Hero"
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import UserRoutes from './routes/UserRoutes';
 
-
-
-function App() {
-
-
+export default function AppRoutes() {
   return (
-    <>
-    <Hero />
-    </>
-  )
-}
+    <BrowserRouter>
+      <Routes>
+        {/* Public and user routes */}
+        <Route path="/*" element={<UserRoutes />} />
 
-export default App
+        {/* Admin routes */}
+        {/* <Route path="/admin/*" element={<AdminRoutes />} /> */}
+      </Routes>
+    </BrowserRouter>
+  );
+}
